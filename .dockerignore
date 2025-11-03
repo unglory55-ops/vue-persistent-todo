@@ -1,0 +1,11 @@
+node_modules
+.nitro
+.nuxt
+.output
+*.log
+.git
+.gitignore
+Dockerfile
+docker-compose.yaml
+dist
+.env
